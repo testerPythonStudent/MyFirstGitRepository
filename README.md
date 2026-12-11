@@ -1,3 +1,3 @@
 # MyFirstGitRepository
-this is new text to check the new lesson_1 branch
-CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT CONFLICT 
+Test
+this supposed to be CONFLICT * 5 or so
